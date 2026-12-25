@@ -52,11 +52,11 @@
   ],
   "projects": [
     {
-      "name": "ICPR26-License-Plate-Recognition",
-      "url": "https://github.com/jaynguyen050506/ICPR26-License-Plate-Recognition",
-      "description": "Low-resolution license plate recognition pipeline built for the ICPR 2026 competition.",
-      "language": "Python",
-      "tags": ["Computer Vision", "Super-Res", "ICPR 2026"]
+      "name": "AI-powered-Productivity-App",
+      "url": "https://github.com/jaynguyen050506/AI-powered-Productivity-App",
+      "description": "Local-first productivity workspace powered by Gemini AI with an autonomous action dispatcher.",
+      "language": "TypeScript",
+      "tags": ["React 19", "Gemini AI", "TypeScript"]
     },
     {
       "name": "Hedge-Fund-Time-Series-Forecasting",
@@ -66,18 +66,18 @@
       "tags": ["Time Series", "ML", "Forecasting"]
     },
     {
-      "name": "AI-powered-Productivity-App",
-      "url": "https://github.com/jaynguyen050506/AI-powered-Productivity-App",
-      "description": "Modern productivity workspace enhanced with AI workflows and intelligent task assistance.",
-      "language": "TypeScript",
-      "tags": ["TypeScript", "AI", "Web App"]
+      "name": "ICPR26-License-Plate-Recognition",
+      "url": "https://github.com/jaynguyen050506/ICPR26-License-Plate-Recognition",
+      "description": "Multi-frame OCR with temporal attention fusion for ICPR 2026 low-resolution plate recognition.",
+      "language": "Python",
+      "tags": ["Computer Vision", "OCR", "ICPR 2026"]
     },
     {
-      "name": "CS231-License-Plate-Recognition",
-      "url": "https://github.com/jaynguyen050506/CS231-License-Plate-Recognition",
-      "description": "End-to-end license plate detection and character recognition pipeline using YOLOv5.",
+      "name": "Verify-And-Rectify",
+      "url": "https://github.com/jaynguyen050506/Verify-And-Rectify",
+      "description": "Training-free closed-loop test-time prompt refinement for in-context visual segmentation.",
       "language": "Python",
-      "tags": ["YOLOv5", "OpenCV", "Deep Learning"]
+      "tags": ["Segmentation", "SAM", "Test-Time"]
     }
   ],
   "links": [

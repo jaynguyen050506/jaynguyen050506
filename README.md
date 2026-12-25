@@ -44,11 +44,11 @@
 </picture>
 
 <p>
-<a href="https://github.com/jaynguyen050506/ICPR26-License-Plate-Recognition">
+<a href="https://github.com/jaynguyen050506/AI-powered-Productivity-App">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img alt="ICPR26-License-Plate-Recognition: Low-resolution license plate recognition pipeline built for the ICPR 2026 competition." src="profile/cards/project-1-dark.svg" width="49%" />
+  <img alt="AI-powered-Productivity-App: Local-first productivity workspace powered by Gemini AI with an autonomous action dispatcher." src="profile/cards/project-1-dark.svg" width="49%" />
 </picture>
 </a>
 <a href="https://github.com/jaynguyen050506/Hedge-Fund-Time-Series-Forecasting">
@@ -61,18 +61,18 @@
 </p>
 
 <p>
-<a href="https://github.com/jaynguyen050506/AI-powered-Productivity-App">
+<a href="https://github.com/jaynguyen050506/ICPR26-License-Plate-Recognition">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="AI-powered-Productivity-App: Modern productivity workspace enhanced with AI workflows and intelligent task assistance." src="profile/cards/project-3-dark.svg" width="49%" />
+  <img alt="ICPR26-License-Plate-Recognition: Multi-frame OCR with temporal attention fusion for ICPR 2026 low-resolution plate recognition." src="profile/cards/project-3-dark.svg" width="49%" />
 </picture>
 </a>
-<a href="https://github.com/jaynguyen050506/CS231-License-Plate-Recognition">
+<a href="https://github.com/jaynguyen050506/Verify-And-Rectify">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
-  <img alt="CS231-License-Plate-Recognition: End-to-end license plate detection and character recognition pipeline using YOLOv5." src="profile/cards/project-4-dark.svg" width="49%" />
+  <img alt="Verify-And-Rectify: Training-free closed-loop test-time prompt refinement for in-context visual segmentation." src="profile/cards/project-4-dark.svg" width="49%" />
 </picture>
 </a>
 </p>
