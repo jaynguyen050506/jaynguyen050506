@@ -1,0 +1,131 @@
+{
+  "username": "jaynguyen050506",
+  "headerName": "JAY NGUYEN",
+  "role": "AI & Computer Vision Researcher",
+  "location": "Ho Chi Minh City, Vietnam",
+  "affiliation": "MMLab-UIT · UIT-VNUHCM",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "left": 0.08,
+      "top": 0.02,
+      "width": 0.84,
+      "height": 0.84
+    },
+    "bgThreshold": 215
+  },
+  "about": [
+    {
+      "message": "Researching computer vision & deep learning at MMLab-UIT",
+      "date": "today"
+    },
+    {
+      "message": "Exploring multimodal foundation models & visual perception",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped low-res license plate recognition for ICPR 2026",
+      "date": "last month"
+    },
+    {
+      "message": "Started AI & Computer Vision journey at UIT-VNUHCM",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "Jupyter", "icon": "jupyter" },
+    { "name": "Hugging Face", "icon": "huggingface" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Actions", "icon": "githubactions" }
+  ],
+  "projects": [
+    {
+      "name": "ICPR26-License-Plate-Recognition",
+      "url": "https://github.com/jaynguyen050506/ICPR26-License-Plate-Recognition",
+      "description": "Low-resolution license plate recognition pipeline built for the ICPR 2026 competition.",
+      "language": "Python",
+      "tags": ["Computer Vision", "Super-Res", "ICPR 2026"]
+    },
+    {
+      "name": "Hedge-Fund-Time-Series-Forecasting",
+      "url": "https://github.com/jaynguyen050506/Hedge-Fund-Time-Series-Forecasting",
+      "description": "Financial time-series forecasting models and experiments for the CS116 hedge fund challenge.",
+      "language": "Jupyter Notebook",
+      "tags": ["Time Series", "ML", "Forecasting"]
+    },
+    {
+      "name": "AI-powered-Productivity-App",
+      "url": "https://github.com/jaynguyen050506/AI-powered-Productivity-App",
+      "description": "Modern productivity workspace enhanced with AI workflows and intelligent task assistance.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "AI", "Web App"]
+    },
+    {
+      "name": "CS231-License-Plate-Recognition",
+      "url": "https://github.com/jaynguyen050506/CS231-License-Plate-Recognition",
+      "description": "End-to-end license plate detection and character recognition pipeline using YOLOv5.",
+      "language": "Python",
+      "tags": ["YOLOv5", "OpenCV", "Deep Learning"]
+    }
+  ],
+  "links": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@_ngv.hoang",
+      "url": "https://www.instagram.com/_ngv.hoang/",
+      "icon": "instagram"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@jaynguyen050506",
+      "url": "https://github.com/jaynguyen050506",
+      "icon": "github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "hoang-nguyen-b3b166325",
+      "url": "https://www.linkedin.com/in/hoang-nguyen-b3b166325/",
+      "icon": "linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "nvhoang050506@gmail.com",
+      "url": "mailto:nvhoang050506@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#F8CAC3", "#F3A399", "#EB746C", "#E1141A", "#BD1015", "#9A0B10", "#680509"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#430A0E", "#650E14", "#8D1117", "#BA141B", "#E1141A", "#F64C50", "#FF9194"]
+    }
+  }
+}
