@@ -96,7 +96,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg" />
-  <img alt="LinkedIn (hoang-nguyen-b3b166325)" src="profile/cards/link-linkedin-dark.svg" width="23%" />
+  <img alt="LinkedIn (Hoang Nguyen)" src="profile/cards/link-linkedin-dark.svg" width="23%" />
 </picture>
 </a>
 <a href="mailto:nvhoang050506@gmail.com">
